@@ -1,42 +1,21 @@
+import json
 from dataclasses import dataclass
 from multiprocessing import Value
-
-from PySide6.QtCore import QObject, Qt, Signal
-from PySide6.QtWidgets import (
-    QAbstractItemView,
-    QApplication,
-    QCheckBox,
-    QComboBox,
-    QDoubleSpinBox,
-    QLabel,
-    QLineEdit,
-    QPlainTextEdit,
-    QMessageBox,
-    QSpinBox,
-    QTabWidget,
-    QTableWidget,
-    QTableWidgetItem,
-    QVBoxLayout,
-)
-
-import json
-
 from typing import Any
 
 from api.client import NexoraClient
-
+from PySide6.QtCore import QObject, Qt, Signal
+from PySide6.QtWidgets import (QAbstractItemView, QApplication, QCheckBox,
+                               QComboBox, QDoubleSpinBox, QLabel, QLineEdit,
+                               QMessageBox, QPlainTextEdit, QSpinBox,
+                               QTableWidget, QTableWidgetItem, QTabWidget,
+                               QVBoxLayout)
 from services.command_field_helper import CommandFieldBuilder
-
-from services.widgets.box_messages import MessageBox
-
 from services.commands_map import COMMANDS_REGISTRY
-
-from services.utils.widgets_utils import apply_style_for_tables, setup_table
-
 from services.pollers.command_poller import CommandPoller
-
 from services.stores.agent_command_store import CommandsStore
-
+from services.utils.widgets_utils import apply_style_for_tables, setup_table
+from services.widgets.box_messages import MessageBox
 from ui.main_window import Ui_MainWindow
 
 

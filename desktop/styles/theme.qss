@@ -2072,7 +2072,6 @@ QPushButton#preferences_test_connection_button:disabled {
   background: #101a23;
   border-color: #293946;
 }
-<<<<<<< HEAD
 
 /* -------------------------------------------------------------------------
    Logs Explorer — compact operator layout
@@ -2555,5 +2554,3 @@ QPlainTextEdit#fleet_logs_stderr_view {
 QTabWidget#fleet_logs_view_tabs {
     min-height: 360px;
 }
-=======
->>>>>>> refs/remotes/origin/main

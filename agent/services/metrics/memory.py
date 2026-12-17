@@ -1,5 +1,6 @@
 import psutil
 
+
 def collect_memory_metrics() -> dict:
     memory = psutil.virtual_memory()
     swap = psutil.swap_memory()

@@ -2,6 +2,7 @@ import json
 
 from channels.generic.websocket import AsyncWebsocketConsumer
 
+
 class MonitoringConsumer(AsyncWebsocketConsumer):
     async def connect(self):
         self.agent_id = self.scope['url_route']['kwargs']['agent_id']

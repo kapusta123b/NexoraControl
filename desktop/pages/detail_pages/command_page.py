@@ -1,19 +1,13 @@
-from PySide6.QtWidgets import QAbstractItemView, QCheckBox, QLineEdit, QTableWidgetItem
-
 import json
-
 from typing import Any
 
 from api.client import NexoraClient
-
+from PySide6.QtWidgets import (QAbstractItemView, QCheckBox, QLineEdit,
+                               QTableWidgetItem)
 from services.command_controller import CommandController, CommandWidgets
-
 from services.commands_map import COMMANDS_REGISTRY
-
-from services.utils.widgets_utils import apply_style_for_tables, setup_table
-
 from services.stores.agent_command_store import CommandsStore
-
+from services.utils.widgets_utils import apply_style_for_tables, setup_table
 from ui.main_window import Ui_MainWindow
 
 

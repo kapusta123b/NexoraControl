@@ -1,14 +1,11 @@
 import colorsys
 
-from styles.metric_colors import MetricColors as C
-
-from services.utils.string_utils import byte_converter
-
-from ui.main_window import Ui_MainWindow
-
-from services.widgets.gauge import SimpleNetdataGauge
 from services.graph_helper import MetricGraphHelper
 from services.stores.agent_metric_store import MetricStore
+from services.utils.string_utils import byte_converter
+from services.widgets.gauge import SimpleNetdataGauge
+from styles.metric_colors import MetricColors as C
+from ui.main_window import Ui_MainWindow
 
 
 class PerformanceComputePage:

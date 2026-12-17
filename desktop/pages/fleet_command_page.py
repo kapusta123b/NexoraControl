@@ -1,17 +1,10 @@
-from PySide6.QtWidgets import QAbstractItemView
-
 from api.client import NexoraClient
-
-from services.stores.agent_store import AgentsListStore
-
+from PySide6.QtWidgets import QAbstractItemView
 from services.command_controller import CommandController, CommandWidgets
-
 from services.commands_map import COMMANDS_REGISTRY
-
-from services.utils.widgets_utils import apply_style_for_tables, setup_table
-
 from services.stores.agent_command_store import CommandsStore
-
+from services.stores.agent_store import AgentsListStore
+from services.utils.widgets_utils import apply_style_for_tables, setup_table
 from ui.main_window import Ui_MainWindow
 
 

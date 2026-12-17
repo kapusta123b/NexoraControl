@@ -1,16 +1,13 @@
+import asyncio
 import time
 
 import psutil
-
-import asyncio
-
 from api.client import BasicClient
-
+from services.metrics.cpu import collect_cpu_metrics
+from services.metrics.disk import collect_storage_data
+from services.metrics.memory import collect_memory_metrics
 from services.metrics.network import collect_network_data
 from services.metrics.thermals import collect_thermal_metrics
-from services.metrics.disk import collect_storage_data
-from services.metrics.cpu import collect_cpu_metrics
-from services.metrics.memory import collect_memory_metrics
 
 
 def collect_metrics() -> dict:

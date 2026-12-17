@@ -1,14 +1,12 @@
 from datetime import timedelta
 
+from asgiref.sync import async_to_sync
+from channels.layers import get_channel_layer
 from django.db import transaction
-
 from django.utils import timezone
 
 from apps.agents.models.agent import Agent
 from apps.agents.models.metric import AgentMetric
-
-from channels.layers import get_channel_layer
-from asgiref.sync import async_to_sync
 
 
 def _normalize_storage_data(metrics_data: dict):

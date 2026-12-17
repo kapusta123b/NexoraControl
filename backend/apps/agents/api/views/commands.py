@@ -1,30 +1,19 @@
+from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework import status
+from rest_framework.exceptions import ValidationError
+from rest_framework.filters import OrderingFilter, SearchFilter
 from rest_framework.generics import ListCreateAPIView
 from rest_framework.response import Response
 from rest_framework.views import APIView
-from rest_framework.filters import OrderingFilter, SearchFilter
-
-from django_filters.rest_framework import DjangoFilterBackend
-
-from apps.agents.models.command import Command
-from apps.agents.api.serializers.command import (
-    CommandListSerializer,
-    CommandPatchSerializer,
-    CommandPendingListSerializer,
-)
 
 from apps.agents.api.pagination import AgentPagination
-
-from apps.agents.selectors.commands import (
-    get_command_queryset,
-)
-
-from rest_framework.exceptions import ValidationError
-
-from apps.agents.services.command import (
-    bulk_update_agent_commands,
-    update_commands_status,
-)
+from apps.agents.api.serializers.command import (CommandListSerializer,
+                                                 CommandPatchSerializer,
+                                                 CommandPendingListSerializer)
+from apps.agents.models.command import Command
+from apps.agents.selectors.commands import get_command_queryset
+from apps.agents.services.command import (bulk_update_agent_commands,
+                                          update_commands_status)
 
 
 class CommandListView(ListCreateAPIView):

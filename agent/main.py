@@ -2,13 +2,12 @@ import asyncio
 import os
 import sys
 
-from rich.console import Console
-
 from api.client import BasicClient
 from bootstrap.setup import setup_agent
 from config.config import load_settings
 from loops.commands import get_command_loop
 from loops.heartbeat import heartbeat_loop
+from rich.console import Console
 
 console = Console()
 

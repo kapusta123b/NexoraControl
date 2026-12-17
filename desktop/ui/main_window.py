@@ -8,22 +8,23 @@
 ## WARNING! All changes made in this file will be lost when recompiling UI file!
 ################################################################################
 
-from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
-    QMetaObject, QObject, QPoint, QRect,
-    QSize, QTime, QUrl, Qt)
-from PySide6.QtGui import (QBrush, QColor, QConicalGradient, QCursor,
-    QFont, QFontDatabase, QGradient, QIcon,
-    QImage, QKeySequence, QLinearGradient, QPainter,
-    QPalette, QPixmap, QRadialGradient, QTransform)
-from PySide6.QtWidgets import (QAbstractItemView, QApplication, QCheckBox, QComboBox,
-    QFrame, QGridLayout, QHBoxLayout, QHeaderView,
-    QLabel, QLayout, QLineEdit, QMainWindow,
-    QPlainTextEdit, QProgressBar, QPushButton, QScrollArea,
-    QSizePolicy, QSpacerItem, QSpinBox, QStackedWidget,
-    QTabWidget, QTableWidget, QTableWidgetItem, QVBoxLayout,
-    QWidget)
-
 from pyqtgraph import PlotWidget
+from PySide6.QtCore import (QCoreApplication, QDate, QDateTime, QLocale,
+                            QMetaObject, QObject, QPoint, QRect, QSize, Qt,
+                            QTime, QUrl)
+from PySide6.QtGui import (QBrush, QColor, QConicalGradient, QCursor, QFont,
+                           QFontDatabase, QGradient, QIcon, QImage,
+                           QKeySequence, QLinearGradient, QPainter, QPalette,
+                           QPixmap, QRadialGradient, QTransform)
+from PySide6.QtWidgets import (QAbstractItemView, QApplication, QCheckBox,
+                               QComboBox, QFrame, QGridLayout, QHBoxLayout,
+                               QHeaderView, QLabel, QLayout, QLineEdit,
+                               QMainWindow, QPlainTextEdit, QProgressBar,
+                               QPushButton, QScrollArea, QSizePolicy,
+                               QSpacerItem, QSpinBox, QStackedWidget,
+                               QTableWidget, QTableWidgetItem, QTabWidget,
+                               QVBoxLayout, QWidget)
+
 
 class Ui_MainWindow(object):
     def setupUi(self, MainWindow):
@@ -403,7 +404,7 @@ class Ui_MainWindow(object):
         self.agent_list.setWidgetResizable(True)
         self.agent_scroll = QWidget()
         self.agent_scroll.setObjectName(u"agent_scroll")
-        self.agent_scroll.setGeometry(QRect(0, 0, 1109, 731))
+        self.agent_scroll.setGeometry(QRect(0, 0, 100, 600))
         self.agent_scroll.setMaximumSize(QSize(16777215, 1000000))
         self.agent_scroll_layout = QVBoxLayout(self.agent_scroll)
         self.agent_scroll_layout.setSpacing(12)
@@ -2768,11 +2769,7 @@ class Ui_MainWindow(object):
         self.fleet_commands_page_scroll.setWidgetResizable(True)
         self.fleet_commands_page_scroll_content = QWidget()
         self.fleet_commands_page_scroll_content.setObjectName(u"fleet_commands_page_scroll_content")
-<<<<<<< HEAD
         self.fleet_commands_page_scroll_content.setGeometry(QRect(0, -75, 1102, 1373))
-=======
-        self.fleet_commands_page_scroll_content.setGeometry(QRect(0, -101, 1103, 1373))
->>>>>>> refs/remotes/origin/main
         self.fleet_commands_page_layout = QVBoxLayout(self.fleet_commands_page_scroll_content)
         self.fleet_commands_page_layout.setSpacing(16)
         self.fleet_commands_page_layout.setObjectName(u"fleet_commands_page_layout")
@@ -3459,11 +3456,7 @@ class Ui_MainWindow(object):
         self.fleet_logs_page_scroll.setWidgetResizable(True)
         self.fleet_logs_page_scroll_content = QWidget()
         self.fleet_logs_page_scroll_content.setObjectName(u"fleet_logs_page_scroll_content")
-<<<<<<< HEAD
         self.fleet_logs_page_scroll_content.setGeometry(QRect(0, 0, 1102, 958))
-=======
-        self.fleet_logs_page_scroll_content.setGeometry(QRect(0, 0, 1117, 940))
->>>>>>> refs/remotes/origin/main
         self.fleet_logs_page_scroll_content.setMinimumSize(QSize(0, 0))
         self.fleet_logs_page_layout = QVBoxLayout(self.fleet_logs_page_scroll_content)
         self.fleet_logs_page_layout.setSpacing(12)
@@ -3668,11 +3661,7 @@ class Ui_MainWindow(object):
         self.fleet_logs_command_fields_scroll.setWidgetResizable(True)
         self.fleet_logs_fields_scroll_content = QWidget()
         self.fleet_logs_fields_scroll_content.setObjectName(u"fleet_logs_fields_scroll_content")
-<<<<<<< HEAD
         self.fleet_logs_fields_scroll_content.setGeometry(QRect(0, 0, 324, 216))
-=======
-        self.fleet_logs_fields_scroll_content.setGeometry(QRect(0, 0, 329, 216))
->>>>>>> refs/remotes/origin/main
         self.fleet_logs_fields_scroll_content.setMinimumSize(QSize(0, 0))
         self.fleet_logs_fields_scroll_content_layout = QVBoxLayout(self.fleet_logs_fields_scroll_content)
         self.fleet_logs_fields_scroll_content_layout.setSpacing(0)
@@ -3782,11 +3771,7 @@ class Ui_MainWindow(object):
         self.fleet_logs_results_column.setContentsMargins(0, 0, 0, 0)
         self.fleet_logs_table_panel = QFrame(self.fleet_logs_page_scroll_content)
         self.fleet_logs_table_panel.setObjectName(u"fleet_logs_table_panel")
-<<<<<<< HEAD
         self.fleet_logs_table_panel.setMinimumSize(QSize(0, 800))
-=======
-        self.fleet_logs_table_panel.setMinimumSize(QSize(0, 440))
->>>>>>> refs/remotes/origin/main
         self.fleet_logs_table_panel_host_layout = QVBoxLayout(self.fleet_logs_table_panel)
         self.fleet_logs_table_panel_host_layout.setObjectName(u"fleet_logs_table_panel_host_layout")
         self.fleet_logs_table_panel_host_layout.setContentsMargins(0, 0, 0, 0)
@@ -3862,7 +3847,6 @@ class Ui_MainWindow(object):
 
 
         self.fleet_logs_table_panel_layout.addLayout(self.fleet_logs_results_filter_grid)
-<<<<<<< HEAD
 
         self.fleet_logs_requests_tab_layout = QVBoxLayout()
         self.fleet_logs_requests_tab_layout.setSpacing(7)
@@ -3982,118 +3966,11 @@ class Ui_MainWindow(object):
         self.fleet_logs_stderr_view.setObjectName(u"fleet_logs_stderr_view")
         self.fleet_logs_stderr_view.setMinimumSize(QSize(0, 400))
         self.fleet_logs_stderr_view.setLineWrapMode(QPlainTextEdit.NoWrap)
-=======
-
-        self.fleet_logs_view_tabs = QTabWidget(self.fleet_logs_table_panel)
-        self.fleet_logs_view_tabs.setObjectName(u"fleet_logs_view_tabs")
-        self.fleet_logs_view_tabs.setMinimumSize(QSize(0, 310))
-        self.fleet_logs_entries_tab = QWidget()
-        self.fleet_logs_entries_tab.setObjectName(u"fleet_logs_entries_tab")
-        self.fleet_logs_entries_layout = QVBoxLayout(self.fleet_logs_entries_tab)
-        self.fleet_logs_entries_layout.setSpacing(0)
-        self.fleet_logs_entries_layout.setObjectName(u"fleet_logs_entries_layout")
-        self.fleet_logs_entries_layout.setContentsMargins(0, 9, 0, 0)
-        self.fleet_logs_table = QTableWidget(self.fleet_logs_entries_tab)
-        if (self.fleet_logs_table.columnCount() < 5):
-            self.fleet_logs_table.setColumnCount(5)
-        __qtablewidgetitem73 = QTableWidgetItem()
-        self.fleet_logs_table.setHorizontalHeaderItem(0, __qtablewidgetitem73)
-        __qtablewidgetitem74 = QTableWidgetItem()
-        self.fleet_logs_table.setHorizontalHeaderItem(1, __qtablewidgetitem74)
-        __qtablewidgetitem75 = QTableWidgetItem()
-        self.fleet_logs_table.setHorizontalHeaderItem(2, __qtablewidgetitem75)
-        __qtablewidgetitem76 = QTableWidgetItem()
-        self.fleet_logs_table.setHorizontalHeaderItem(3, __qtablewidgetitem76)
-        __qtablewidgetitem77 = QTableWidgetItem()
-        self.fleet_logs_table.setHorizontalHeaderItem(4, __qtablewidgetitem77)
-        self.fleet_logs_table.setObjectName(u"fleet_logs_table")
-        self.fleet_logs_table.setMinimumSize(QSize(0, 250))
-        self.fleet_logs_table.setEditTriggers(QAbstractItemView.NoEditTriggers)
-        self.fleet_logs_table.setAlternatingRowColors(True)
-        self.fleet_logs_table.setSelectionMode(QAbstractItemView.SingleSelection)
-        self.fleet_logs_table.setSelectionBehavior(QAbstractItemView.SelectRows)
-        self.fleet_logs_table.setShowGrid(False)
-        self.fleet_logs_table.setSortingEnabled(False)
-        self.fleet_logs_table.setWordWrap(False)
-        self.fleet_logs_table.setRowCount(0)
-        self.fleet_logs_table.setColumnCount(5)
-
-        self.fleet_logs_entries_layout.addWidget(self.fleet_logs_table)
-
-        self.fleet_logs_view_tabs.addTab(self.fleet_logs_entries_tab, "")
-        self.fleet_logs_raw_tab = QWidget()
-        self.fleet_logs_raw_tab.setObjectName(u"fleet_logs_raw_tab")
-        self.fleet_logs_raw_layout = QVBoxLayout(self.fleet_logs_raw_tab)
-        self.fleet_logs_raw_layout.setSpacing(0)
-        self.fleet_logs_raw_layout.setObjectName(u"fleet_logs_raw_layout")
-        self.fleet_logs_raw_layout.setContentsMargins(0, 9, 0, 0)
-        self.fleet_logs_raw_view = QPlainTextEdit(self.fleet_logs_raw_tab)
-        self.fleet_logs_raw_view.setObjectName(u"fleet_logs_raw_view")
-        self.fleet_logs_raw_view.setMinimumSize(QSize(0, 320))
-        self.fleet_logs_raw_view.setLineWrapMode(QPlainTextEdit.NoWrap)
-        self.fleet_logs_raw_view.setReadOnly(True)
-
-        self.fleet_logs_raw_layout.addWidget(self.fleet_logs_raw_view)
-
-        self.fleet_logs_view_tabs.addTab(self.fleet_logs_raw_tab, "")
-        self.fleet_logs_errors_tab = QWidget()
-        self.fleet_logs_errors_tab.setObjectName(u"fleet_logs_errors_tab")
-        self.fleet_logs_errors_tab_layout = QVBoxLayout(self.fleet_logs_errors_tab)
-        self.fleet_logs_errors_tab_layout.setSpacing(0)
-        self.fleet_logs_errors_tab_layout.setObjectName(u"fleet_logs_errors_tab_layout")
-        self.fleet_logs_errors_tab_layout.setContentsMargins(0, 0, 0, 0)
-        self.fleet_logs_stderr_view = QPlainTextEdit(self.fleet_logs_errors_tab)
-        self.fleet_logs_stderr_view.setObjectName(u"fleet_logs_stderr_view")
->>>>>>> refs/remotes/origin/main
         self.fleet_logs_stderr_view.setReadOnly(True)
 
         self.fleet_logs_errors_tab_layout.addWidget(self.fleet_logs_stderr_view)
 
         self.fleet_logs_view_tabs.addTab(self.fleet_logs_errors_tab, "")
-<<<<<<< HEAD
-=======
-        self.fleet_logs_requests_tab = QWidget()
-        self.fleet_logs_requests_tab.setObjectName(u"fleet_logs_requests_tab")
-        self.fleet_logs_requests_tab_layout = QVBoxLayout(self.fleet_logs_requests_tab)
-        self.fleet_logs_requests_tab_layout.setSpacing(7)
-        self.fleet_logs_requests_tab_layout.setObjectName(u"fleet_logs_requests_tab_layout")
-        self.fleet_logs_requests_tab_layout.setContentsMargins(0, 0, 0, 0)
-        self.fleet_logs_requests_hint = QLabel(self.fleet_logs_requests_tab)
-        self.fleet_logs_requests_hint.setObjectName(u"fleet_logs_requests_hint")
-        self.fleet_logs_requests_hint.setWordWrap(True)
-
-        self.fleet_logs_requests_tab_layout.addWidget(self.fleet_logs_requests_hint)
-
-        self.fleet_logs_request_history_table = QTableWidget(self.fleet_logs_requests_tab)
-        if (self.fleet_logs_request_history_table.columnCount() < 6):
-            self.fleet_logs_request_history_table.setColumnCount(6)
-        __qtablewidgetitem78 = QTableWidgetItem()
-        self.fleet_logs_request_history_table.setHorizontalHeaderItem(0, __qtablewidgetitem78)
-        __qtablewidgetitem79 = QTableWidgetItem()
-        self.fleet_logs_request_history_table.setHorizontalHeaderItem(1, __qtablewidgetitem79)
-        __qtablewidgetitem80 = QTableWidgetItem()
-        self.fleet_logs_request_history_table.setHorizontalHeaderItem(2, __qtablewidgetitem80)
-        __qtablewidgetitem81 = QTableWidgetItem()
-        self.fleet_logs_request_history_table.setHorizontalHeaderItem(3, __qtablewidgetitem81)
-        __qtablewidgetitem82 = QTableWidgetItem()
-        self.fleet_logs_request_history_table.setHorizontalHeaderItem(4, __qtablewidgetitem82)
-        __qtablewidgetitem83 = QTableWidgetItem()
-        self.fleet_logs_request_history_table.setHorizontalHeaderItem(5, __qtablewidgetitem83)
-        self.fleet_logs_request_history_table.setObjectName(u"fleet_logs_request_history_table")
-        self.fleet_logs_request_history_table.setMinimumSize(QSize(0, 220))
-        self.fleet_logs_request_history_table.setEditTriggers(QAbstractItemView.NoEditTriggers)
-        self.fleet_logs_request_history_table.setAlternatingRowColors(True)
-        self.fleet_logs_request_history_table.setSelectionMode(QAbstractItemView.SingleSelection)
-        self.fleet_logs_request_history_table.setSelectionBehavior(QAbstractItemView.SelectRows)
-        self.fleet_logs_request_history_table.setShowGrid(False)
-        self.fleet_logs_request_history_table.setSortingEnabled(False)
-        self.fleet_logs_request_history_table.setRowCount(0)
-        self.fleet_logs_request_history_table.setColumnCount(6)
-
-        self.fleet_logs_requests_tab_layout.addWidget(self.fleet_logs_request_history_table)
-
-        self.fleet_logs_view_tabs.addTab(self.fleet_logs_requests_tab, "")
->>>>>>> refs/remotes/origin/main
 
         self.fleet_logs_table_panel_layout.addWidget(self.fleet_logs_view_tabs)
 
@@ -4123,7 +4000,6 @@ class Ui_MainWindow(object):
 
 
         self.fleet_logs_results_column.addWidget(self.fleet_logs_table_panel)
-<<<<<<< HEAD
 
         self.fleet_logs_results_column.setStretch(0, 1)
 
@@ -4132,69 +4008,6 @@ class Ui_MainWindow(object):
         self.fleet_logs_workspace_row.setStretch(0, 4)
         self.fleet_logs_workspace_row.setStretch(1, 8)
 
-=======
-
-        self.fleet_logs_details_panel = QFrame(self.fleet_logs_page_scroll_content)
-        self.fleet_logs_details_panel.setObjectName(u"fleet_logs_details_panel")
-        self.fleet_logs_details_panel.setMinimumSize(QSize(0, 175))
-        self.fleet_logs_details_panel.setMaximumSize(QSize(16777215, 270))
-        self.fleet_logs_details_panel_host_layout = QVBoxLayout(self.fleet_logs_details_panel)
-        self.fleet_logs_details_panel_host_layout.setObjectName(u"fleet_logs_details_panel_host_layout")
-        self.fleet_logs_details_panel_host_layout.setContentsMargins(0, 0, 0, 0)
-        self.fleet_logs_details_panel_layout = QVBoxLayout()
-        self.fleet_logs_details_panel_layout.setSpacing(10)
-        self.fleet_logs_details_panel_layout.setObjectName(u"fleet_logs_details_panel_layout")
-        self.fleet_logs_details_panel_layout.setContentsMargins(16, 13, 16, 14)
-        self.fleet_logs_details_heading_row = QHBoxLayout()
-        self.fleet_logs_details_heading_row.setSpacing(10)
-        self.fleet_logs_details_heading_row.setObjectName(u"fleet_logs_details_heading_row")
-        self.fleet_logs_details_heading_row.setContentsMargins(0, 0, 0, 0)
-        self.fleet_logs_details_panel_header = QLabel(self.fleet_logs_details_panel)
-        self.fleet_logs_details_panel_header.setObjectName(u"fleet_logs_details_panel_header")
-
-        self.fleet_logs_details_heading_row.addWidget(self.fleet_logs_details_panel_header)
-
-        self.fleet_logs_details_heading_spacer = QSpacerItem(20, 12, QSizePolicy.Policy.Expanding, QSizePolicy.Policy.Minimum)
-
-        self.fleet_logs_details_heading_row.addItem(self.fleet_logs_details_heading_spacer)
-
-        self.fleet_logs_copy_button = QPushButton(self.fleet_logs_details_panel)
-        self.fleet_logs_copy_button.setObjectName(u"fleet_logs_copy_button")
-
-        self.fleet_logs_details_heading_row.addWidget(self.fleet_logs_copy_button)
-
-
-        self.fleet_logs_details_panel_layout.addLayout(self.fleet_logs_details_heading_row)
-
-        self.fleet_logs_event_metadata = QLabel(self.fleet_logs_details_panel)
-        self.fleet_logs_event_metadata.setObjectName(u"fleet_logs_event_metadata")
-        self.fleet_logs_event_metadata.setWordWrap(True)
-
-        self.fleet_logs_details_panel_layout.addWidget(self.fleet_logs_event_metadata)
-
-        self.fleet_logs_details_view = QPlainTextEdit(self.fleet_logs_details_panel)
-        self.fleet_logs_details_view.setObjectName(u"fleet_logs_details_view")
-        self.fleet_logs_details_view.setMinimumSize(QSize(0, 100))
-        self.fleet_logs_details_view.setLineWrapMode(QPlainTextEdit.NoWrap)
-        self.fleet_logs_details_view.setReadOnly(True)
-
-        self.fleet_logs_details_panel_layout.addWidget(self.fleet_logs_details_view)
-
-
-        self.fleet_logs_details_panel_host_layout.addLayout(self.fleet_logs_details_panel_layout)
-
-
-        self.fleet_logs_results_column.addWidget(self.fleet_logs_details_panel)
-
-        self.fleet_logs_results_column.setStretch(0, 7)
-        self.fleet_logs_results_column.setStretch(1, 3)
-
-        self.fleet_logs_workspace_row.addLayout(self.fleet_logs_results_column)
-
-        self.fleet_logs_workspace_row.setStretch(0, 4)
-        self.fleet_logs_workspace_row.setStretch(1, 8)
-
->>>>>>> refs/remotes/origin/main
         self.fleet_logs_page_layout.addLayout(self.fleet_logs_workspace_row)
 
         self.fleet_logs_page_scroll.setWidget(self.fleet_logs_page_scroll_content)
@@ -4336,14 +4149,8 @@ class Ui_MainWindow(object):
         self.preferences_page_layout.addWidget(self.preferences_connection_panel)
 
         self.preferences_settings_grid = QGridLayout()
-<<<<<<< HEAD
         self.preferences_settings_grid.setSpacing(14)
         self.preferences_settings_grid.setObjectName(u"preferences_settings_grid")
-=======
-        self.preferences_settings_grid.setObjectName(u"preferences_settings_grid")
-        self.preferences_settings_grid.setHorizontalSpacing(14)
-        self.preferences_settings_grid.setVerticalSpacing(14)
->>>>>>> refs/remotes/origin/main
         self.preferences_settings_grid.setContentsMargins(0, 0, 0, 0)
         self.preferences_refresh_panel = QFrame(self.preferences_page_scroll_content)
         self.preferences_refresh_panel.setObjectName(u"preferences_refresh_panel")
@@ -4654,15 +4461,9 @@ class Ui_MainWindow(object):
         self.agent_detail_stacked_content.setCurrentIndex(3)
         self.performance_stacked_content.setCurrentIndex(2)
         self.agent_command_result_tabs.setCurrentIndex(0)
-<<<<<<< HEAD
         self.fleet_command_result_tabs.setCurrentIndex(0)
         self.fleet_logs_payload_tabs.setCurrentIndex(0)
         self.fleet_logs_view_tabs.setCurrentIndex(0)
-=======
-        self.fleet_command_result_tabs.setCurrentIndex(1)
-        self.fleet_logs_payload_tabs.setCurrentIndex(1)
-        self.fleet_logs_view_tabs.setCurrentIndex(1)
->>>>>>> refs/remotes/origin/main
 
 
         QMetaObject.connectSlotsByName(MainWindow)
@@ -5080,64 +4881,10 @@ class Ui_MainWindow(object):
         self.fleet_command_stderr_view.setPlaceholderText(QCoreApplication.translate("MainWindow", u"No stderr captured for the selected execution.", None))
         self.fleet_command_result_tabs.setTabText(self.fleet_command_result_tabs.indexOf(self.fleet_command_stderr_tab), QCoreApplication.translate("MainWindow", u"STDERR", None))
         self.fleet_command_copy_output_button.setText(QCoreApplication.translate("MainWindow", u"Copy output", None))
-<<<<<<< HEAD
         self.fleet_logs_details_panel_header.setText(QCoreApplication.translate("MainWindow", u"SELECTED ENTRY", None))
         self.fleet_logs_copy_button.setText(QCoreApplication.translate("MainWindow", u"Copy entry", None))
         self.fleet_logs_event_metadata.setText(QCoreApplication.translate("MainWindow", u"No entry selected \u2014 choose a row to inspect its original message and metadata.", None))
         self.fleet_logs_details_view.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Selected event payload and source metadata will appear here.", None))
-=======
-        self.fleet_logs_title.setText(QCoreApplication.translate("MainWindow", u"Logs explorer", None))
-        self.fleet_logs_subtitle.setText(QCoreApplication.translate("MainWindow", u"Source-aware log requests, dynamic parameters, and faithful log output.", None))
-        self.fleet_logs_refresh_button.setText(QCoreApplication.translate("MainWindow", u"Fetch logs", None))
-        self.fleet_logs_export_button.setText(QCoreApplication.translate("MainWindow", u"Export results", None))
-        self.fleet_logs_filters_panel_header.setText(QCoreApplication.translate("MainWindow", u"01  /  LOG REQUEST", None))
-        self.fleet_logs_clear_filters_button.setText(QCoreApplication.translate("MainWindow", u"Reset", None))
-        self.fleet_logs_filters_caption.setText(QCoreApplication.translate("MainWindow", u"Choose a host and log source. Parameters are generated from the selected command schema.", None))
-        self.fleet_logs_agent_field_label.setText(QCoreApplication.translate("MainWindow", u"TARGET AGENT  *", None))
-        self.fleet_logs_source_field_label.setText(QCoreApplication.translate("MainWindow", u"LOG OPERATION  *", None))
-        self.fleet_logs_agent_combo.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Select a connected agent", None))
-        self.fleet_logs_source_combo.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Select command\u2026", None))
-        self.fleet_logs_command_display_title.setText(QCoreApplication.translate("MainWindow", u"No given command", None))
-        self.fleet_logs_command_risk_badge.setText("")
-        self.fleet_logs_command_command_key.setText(QCoreApplication.translate("MainWindow", u"Please select a command above", None))
-        self.fleet_logs_command_description.setText("")
-        self.fleet_logs_fields_label.setText(QCoreApplication.translate("MainWindow", u"COMMAND PARAMETERS", None))
-        self.fleet_logs_command_fields_count.setText(QCoreApplication.translate("MainWindow", u"4 FIELDS  /  1 REQUIRED", None))
-#if QT_CONFIG(tooltip)
-        self.fleet_logs_command_fields_container.setToolTip(QCoreApplication.translate("MainWindow", u"Empty at design time. CommandFieldBuilder populates fleet_logs_command_fields_layout.", None))
-#endif // QT_CONFIG(tooltip)
-        self.fleet_logs_payload_label.setText(QCoreApplication.translate("MainWindow", u"REQUEST PAYLOAD", None))
-#if QT_CONFIG(tooltip)
-        self.fleet_logs_raw_mode_checkbox.setToolTip(QCoreApplication.translate("MainWindow", u"Use advanced raw editing only after validating the JSON payload before dispatch.", None))
-#endif // QT_CONFIG(tooltip)
-        self.fleet_logs_raw_mode_checkbox.setText(QCoreApplication.translate("MainWindow", u"Edit raw JSON", None))
-#if QT_CONFIG(tooltip)
-        self.fleet_logs_payload_editor.setToolTip(QCoreApplication.translate("MainWindow", u"Generated command payload, editable when raw JSON mode is enabled.", None))
-#endif // QT_CONFIG(tooltip)
-        self.fleet_logs_payload_editor.setPlaceholderText(QCoreApplication.translate("MainWindow", u"{}", None))
-        self.fleet_logs_payload_tabs.setTabText(self.fleet_logs_payload_tabs.indexOf(self.fleet_logs_payload_json_tab), QCoreApplication.translate("MainWindow", u"Payload JSON", None))
-        self.fleet_logs_request_preview_label.setText(QCoreApplication.translate("MainWindow", u"FULL REQUEST PREVIEW", None))
-        self.fleet_logs_request_preview.setPlaceholderText(QCoreApplication.translate("MainWindow", u"{}", None))
-        self.fleet_logs_payload_tabs.setTabText(self.fleet_logs_payload_tabs.indexOf(self.fleet_logs_payload_preview_tab), QCoreApplication.translate("MainWindow", u"Request preview", None))
-        self.fleet_logs_table_panel_header.setText(QCoreApplication.translate("MainWindow", u"LOG OUTPUT", None))
-        self.fleet_logs_query_status.setText(QCoreApplication.translate("MainWindow", u"IDLE", None))
-        self.fleet_logs_count_label.setText(QCoreApplication.translate("MainWindow", u"0 ENTRIES", None))
-        self.fleet_logs_table_panel_caption.setText(QCoreApplication.translate("MainWindow", u"Structured entries appear when the source provides metadata; raw output is always preserved.", None))
-        self.fleet_logs_search_field_label.setText(QCoreApplication.translate("MainWindow", u"SEARCH RESULTS", None))
-        self.fleet_logs_level_field_label.setText(QCoreApplication.translate("MainWindow", u"SEVERITY FILTER", None))
-        self.fleet_logs_search.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Search loaded messages", None))
-        self.fleet_logs_level_combo.setItemText(0, QCoreApplication.translate("MainWindow", u"All levels", None))
-        self.fleet_logs_level_combo.setItemText(1, QCoreApplication.translate("MainWindow", u"Emergency", None))
-        self.fleet_logs_level_combo.setItemText(2, QCoreApplication.translate("MainWindow", u"Alert", None))
-        self.fleet_logs_level_combo.setItemText(3, QCoreApplication.translate("MainWindow", u"Critical", None))
-        self.fleet_logs_level_combo.setItemText(4, QCoreApplication.translate("MainWindow", u"Error", None))
-        self.fleet_logs_level_combo.setItemText(5, QCoreApplication.translate("MainWindow", u"Warning", None))
-        self.fleet_logs_level_combo.setItemText(6, QCoreApplication.translate("MainWindow", u"Notice", None))
-        self.fleet_logs_level_combo.setItemText(7, QCoreApplication.translate("MainWindow", u"Info", None))
-        self.fleet_logs_level_combo.setItemText(8, QCoreApplication.translate("MainWindow", u"Debug", None))
-        self.fleet_logs_level_combo.setItemText(9, QCoreApplication.translate("MainWindow", u"Unknown", None))
-
->>>>>>> refs/remotes/origin/main
         ___qtablewidgetitem73 = self.fleet_logs_table.horizontalHeaderItem(0)
         ___qtablewidgetitem73.setText(QCoreApplication.translate("MainWindow", u"TIME", None))
         ___qtablewidgetitem74 = self.fleet_logs_table.horizontalHeaderItem(1)
@@ -5148,7 +4895,6 @@ class Ui_MainWindow(object):
         ___qtablewidgetitem76.setText(QCoreApplication.translate("MainWindow", u"LEVEL", None))
         ___qtablewidgetitem77 = self.fleet_logs_table.horizontalHeaderItem(4)
         ___qtablewidgetitem77.setText(QCoreApplication.translate("MainWindow", u"MESSAGE / EVENT", None))
-<<<<<<< HEAD
         self.fleet_logs_title.setText(QCoreApplication.translate("MainWindow", u"Logs explorer", None))
         self.fleet_logs_subtitle.setText(QCoreApplication.translate("MainWindow", u"Source-aware log requests, dynamic parameters, and faithful log output.", None))
         self.fleet_logs_refresh_button.setText(QCoreApplication.translate("MainWindow", u"Fetch logs", None))
@@ -5204,14 +4950,6 @@ class Ui_MainWindow(object):
         self.fleet_logs_level_combo.setItemText(9, QCoreApplication.translate("MainWindow", u"Unknown", None))
 
         self.fleet_logs_requests_hint.setText(QCoreApplication.translate("MainWindow", u"Select a request row to load its output and error stream in the tabs below.", None))
-=======
-        self.fleet_logs_view_tabs.setTabText(self.fleet_logs_view_tabs.indexOf(self.fleet_logs_entries_tab), QCoreApplication.translate("MainWindow", u"Entries", None))
-        self.fleet_logs_raw_view.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Fetch logs to inspect the native text returned by the selected source.", None))
-        self.fleet_logs_view_tabs.setTabText(self.fleet_logs_view_tabs.indexOf(self.fleet_logs_raw_tab), QCoreApplication.translate("MainWindow", u"Raw output", None))
-        self.fleet_logs_stderr_view.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Validation errors and command failures appear here.", None))
-        self.fleet_logs_view_tabs.setTabText(self.fleet_logs_view_tabs.indexOf(self.fleet_logs_errors_tab), QCoreApplication.translate("MainWindow", u"Errors", None))
-        self.fleet_logs_requests_hint.setText(QCoreApplication.translate("MainWindow", u"Select a previous log request to inspect its saved output.", None))
->>>>>>> refs/remotes/origin/main
         ___qtablewidgetitem78 = self.fleet_logs_request_history_table.horizontalHeaderItem(0)
         ___qtablewidgetitem78.setText(QCoreApplication.translate("MainWindow", u"ID", None))
         ___qtablewidgetitem79 = self.fleet_logs_request_history_table.horizontalHeaderItem(1)
@@ -5224,7 +4962,6 @@ class Ui_MainWindow(object):
         ___qtablewidgetitem82.setText(QCoreApplication.translate("MainWindow", u"STARTED", None))
         ___qtablewidgetitem83 = self.fleet_logs_request_history_table.horizontalHeaderItem(5)
         ___qtablewidgetitem83.setText(QCoreApplication.translate("MainWindow", u"FINISHED", None))
-<<<<<<< HEAD
         self.fleet_logs_output_tab_title.setText(QCoreApplication.translate("MainWindow", u"SELECTED REQUEST OUTPUT", None))
         self.fleet_logs_copy_output_button.setText(QCoreApplication.translate("MainWindow", u"Copy output", None))
         self.fleet_logs_stdout_view.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Select a request to inspect its captured output.", None))
@@ -5248,28 +4985,6 @@ class Ui_MainWindow(object):
         self.preferences_endpoint_edit.setToolTip(QCoreApplication.translate("MainWindow", u"Base URL used to build all desktop API requests.", None))
 #endif // QT_CONFIG(tooltip)
         self.preferences_endpoint_edit.setPlaceholderText(QCoreApplication.translate("MainWindow", u"http://127.0.0.1:8000/api/v1/", None))
-=======
-        self.fleet_logs_view_tabs.setTabText(self.fleet_logs_view_tabs.indexOf(self.fleet_logs_requests_tab), QCoreApplication.translate("MainWindow", u"Requests", None))
-        self.fleet_logs_format_label.setText(QCoreApplication.translate("MainWindow", u"SOURCE FORMAT  /  RAW OUTPUT PRESERVED", None))
-        self.fleet_logs_results_note.setText(QCoreApplication.translate("MainWindow", u"Previous fetches are available in Requests.", None))
-        self.fleet_logs_details_panel_header.setText(QCoreApplication.translate("MainWindow", u"SELECTED ENTRY", None))
-        self.fleet_logs_copy_button.setText(QCoreApplication.translate("MainWindow", u"Copy entry", None))
-        self.fleet_logs_event_metadata.setText(QCoreApplication.translate("MainWindow", u"No entry selected \u2014 choose a row to inspect its original message and metadata.", None))
-        self.fleet_logs_details_view.setPlaceholderText(QCoreApplication.translate("MainWindow", u"Selected event payload and source metadata will appear here.", None))
-        self.prefs_title.setText(QCoreApplication.translate("MainWindow", u"Settings", None))
-        self.prefs_subtitle.setText(QCoreApplication.translate("MainWindow", u"Configure the backend connection and local desktop behavior.", None))
-        self.preferences_connection_panel_header.setText(QCoreApplication.translate("MainWindow", u"01  /  BACKEND CONNECTION", None))
-        self.preferences_connection_status_label.setText(QCoreApplication.translate("MainWindow", u"NOT TESTED", None))
-#if QT_CONFIG(tooltip)
-        self.preferences_connection_status_label.setToolTip(QCoreApplication.translate("MainWindow", u"The connection test has not been run yet.", None))
-#endif // QT_CONFIG(tooltip)
-        self.preferences_connection_panel_caption.setText(QCoreApplication.translate("MainWindow", u"Set the API base URL used by the desktop client. Include the /api/v1/ prefix; do not add individual endpoint paths.", None))
-        self.preferences_endpoint_label.setText(QCoreApplication.translate("MainWindow", u"BACKEND API URL", None))
-        self.preferences_endpoint_edit.setPlaceholderText(QCoreApplication.translate("MainWindow", u"http://127.0.0.1:8000/api/v1/", None))
-#if QT_CONFIG(tooltip)
-        self.preferences_endpoint_edit.setToolTip(QCoreApplication.translate("MainWindow", u"Base URL used to build all desktop API requests.", None))
-#endif // QT_CONFIG(tooltip)
->>>>>>> refs/remotes/origin/main
         self.preferences_test_connection_button.setText(QCoreApplication.translate("MainWindow", u"Test connection", None))
         self.preferences_endpoint_hint.setText(QCoreApplication.translate("MainWindow", u"Example: https://monitor.example.com/api/v1/  \u2022  Use HTTPS for remote deployments.", None))
         self.preferences_refresh_panel_header.setText(QCoreApplication.translate("MainWindow", u"02  /  REFRESH BEHAVIOR", None))

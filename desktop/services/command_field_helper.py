@@ -1,19 +1,8 @@
 from PySide6.QtCore import Qt
-
-from PySide6.QtWidgets import (
-    QAbstractSpinBox,
-    QCheckBox,
-    QComboBox,
-    QDoubleSpinBox,
-    QFrame,
-    QHBoxLayout,
-    QLabel,
-    QLineEdit,
-    QSizePolicy,
-    QSpinBox,
-    QVBoxLayout,
-    QWidget,
-)
+from PySide6.QtWidgets import (QAbstractSpinBox, QCheckBox, QComboBox,
+                               QDoubleSpinBox, QFrame, QHBoxLayout, QLabel,
+                               QLineEdit, QSizePolicy, QSpinBox, QVBoxLayout,
+                               QWidget)
 
 
 class CommandFieldBuilder:

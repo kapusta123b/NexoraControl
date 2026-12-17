@@ -1,9 +1,7 @@
 from typing import Any, Callable
 
-from PySide6.QtCore import QObject, QThread
-
 from api.client import NexoraClient
-
+from PySide6.QtCore import QObject, QThread
 from services.widgets.box_messages import MessageBox
 
 

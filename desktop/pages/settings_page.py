@@ -1,15 +1,11 @@
 from __future__ import annotations
 
-from PySide6.QtCore import QObject, QThread, Slot
-
 from api.client import NexoraClient
-
+from PySide6.QtCore import QObject, QThread, Slot
 from services.app_settings import DesktopPreferences, normalize_api_base_url
 from services.stores.settings_store import DesktopSettingsStore
 from services.workers.connection_worker import ConnectionTestWorker
-
 from ui.main_window import Ui_MainWindow
-
 from version import APP_VERSION
 
 

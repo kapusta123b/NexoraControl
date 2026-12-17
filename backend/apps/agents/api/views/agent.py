@@ -1,31 +1,20 @@
-from apps.agents.api.authentication import AgentTokenAuthentication
-
-from rest_framework.permissions import IsAuthenticated
-
+from django_filters.rest_framework import DjangoFilterBackend
 from rest_framework import generics, status
-
-from rest_framework.mixins import CreateModelMixin
 from rest_framework.filters import OrderingFilter, SearchFilter
+from rest_framework.mixins import CreateModelMixin
+from rest_framework.permissions import IsAuthenticated
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
+from apps.agents.api.authentication import AgentTokenAuthentication
 from apps.agents.api.pagination import AgentPagination
-
-
-from django_filters.rest_framework import DjangoFilterBackend
-
-from apps.agents.api.serializers.detail import (
-    AgentDetailSerializer,
-    AgentHeartbeatSerializer,
-    AgentSystemInfoSerializer,
-)
 from apps.agents.api.serializers.create import AgentListCreateSerializer
-
+from apps.agents.api.serializers.detail import (AgentDetailSerializer,
+                                                AgentHeartbeatSerializer,
+                                                AgentSystemInfoSerializer)
 from apps.agents.models.agent import Agent
 from apps.agents.models.agent_information import AgentSystemInfo
-
 from apps.agents.selectors.agents import register_new_agent
-
 from apps.agents.services.heartbeat import heartbeat_manager
 
 

@@ -1,7 +1,5 @@
 from PySide6.QtCore import Qt, Signal
-
 from PySide6.QtWidgets import QWidget
-
 from services.utils.widgets_utils import apply_style_property
 from ui.agent_card import Ui_card_form
 

@@ -1,26 +1,20 @@
 from pathlib import Path
-
 from urllib.parse import urlparse
 
 import httpx
-
+from api.client import BasicClient
+from config.config import Settings, load_settings
+from decouple import config
 from rich.console import Console
+from rich.live import Live
 from rich.panel import Panel
 from rich.prompt import Prompt
+from rich.spinner import Spinner
 from rich.status import Status
 from rich.table import Table
-from rich.live import Live
-from rich.spinner import Spinner
-
-from decouple import config
-
-from api.client import BasicClient
-
-from config.config import Settings, load_settings
-
 from services.hardware_parser import ProductionParser
-
-from services.utils import get_os_info, get_public_ip_native, get_system_hostname
+from services.utils import (get_os_info, get_public_ip_native,
+                            get_system_hostname)
 
 console = Console()
 

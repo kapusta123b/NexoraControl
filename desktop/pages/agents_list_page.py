@@ -1,9 +1,7 @@
 from pages.agent_detail_page import AgentDetailController
-
 from services.pollers.agents_list_poller import AgentsListPoller
-from services.widgets.agent_card import AgentCardWidget
 from services.stores.agent_store import AgentsListStore
-
+from services.widgets.agent_card import AgentCardWidget
 from ui.main_window import Ui_MainWindow
 
 

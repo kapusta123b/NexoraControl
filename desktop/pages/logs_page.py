@@ -1,19 +1,10 @@
-from PySide6.QtWidgets import QTableWidget
-
 from api.client import NexoraClient
-
+from PySide6.QtWidgets import QTableWidget
 from services.command_controller import CommandController, CommandWidgets
-
 from services.pollers.command_poller import CommandPoller
-
 from services.stores.agent_command_store import CommandsStore
 from services.stores.agent_store import AgentsListStore
-
-from services.utils.widgets_utils import (
-    apply_style_for_tables,
-    setup_table,
-)
-
+from services.utils.widgets_utils import apply_style_for_tables, setup_table
 from ui.main_window import Ui_MainWindow
 
 LOG_COMMANDS = {
@@ -41,11 +32,7 @@ class LogsController(CommandController):
             layout=self.ui.fleet_logs_command_fields_layout,
             payload_editor=self.ui.fleet_logs_payload_editor,
             request_preview=self.ui.fleet_logs_request_preview,
-<<<<<<< HEAD
             output_view=self.ui.fleet_logs_stdout_view,
-=======
-            output_view=self.ui.fleet_logs_raw_view,
->>>>>>> refs/remotes/origin/main
             stderr_view=self.ui.fleet_logs_stderr_view,
         )
 
@@ -91,13 +78,10 @@ class LogsController(CommandController):
 
         self.ui.fleet_logs_refresh_button.clicked.connect(self.send_command)
 
-<<<<<<< HEAD
         self.ui.fleet_logs_copy_output_button.clicked.connect(
             lambda: self.copy_history_output_to_clipboard(self.ui.fleet_logs_view_tabs)
         )
 
-=======
->>>>>>> refs/remotes/origin/main
     def on_select_target_agent(self, agent_name: str) -> None:
         if not agent_name:
             return
@@ -157,18 +141,11 @@ class LogsController(CommandController):
         output = command["output"]
         errors = command["errors"]
 
-<<<<<<< HEAD
         self.ui.fleet_logs_stdout_view.setPlainText(str(output))
         self.ui.fleet_logs_stderr_view.setPlainText(str(errors))
 
     def populate_request_history_table(self, commands: list[dict]):
-=======
-        self.ui.fleet_logs_raw_view.setPlainText(str(output))
-        self.ui.fleet_logs_stderr_view.setPlainText(str(errors))
 
-    def populate_request_history_table(self, commands: list[dict]):
-
->>>>>>> refs/remotes/origin/main
         self.commands_by_id = {command["id"]: command for command in commands}
 
         setup_table(

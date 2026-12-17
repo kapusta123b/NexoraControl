@@ -1,6 +1,9 @@
 import uuid
+
 from rest_framework import authentication, exceptions
+
 from apps.agents.models import Agent
+
 
 class AgentTokenAuthentication(authentication.BaseAuthentication):
     def authenticate(self, request):

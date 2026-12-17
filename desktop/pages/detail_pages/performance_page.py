@@ -1,20 +1,15 @@
 from api.client import NexoraClient
-
-from services.workers.metric_worker import LiveMetricsWorker
-
-from .performance_pages.network_page import PerformanceNetworkPage
-from .performance_pages.thermal_page import PerformanceThermalPage
-from .performance_pages.storage_page import PerformanceStoragePage
-from .performance_pages.compute_page import PerformanceComputePage
-
+from PySide6.QtCore import QObject, QThread
+from PySide6.QtWidgets import QButtonGroup
 from services.pollers.metrics_poller import AgentMetricPoller
 from services.stores.agent_metric_store import MetricStore
-
+from services.workers.metric_worker import LiveMetricsWorker
 from ui.main_window import Ui_MainWindow
 
-from PySide6.QtWidgets import QButtonGroup
-
-from PySide6.QtCore import QObject, QThread
+from .performance_pages.compute_page import PerformanceComputePage
+from .performance_pages.network_page import PerformanceNetworkPage
+from .performance_pages.storage_page import PerformanceStoragePage
+from .performance_pages.thermal_page import PerformanceThermalPage
 
 
 class DetailPerformanceController(QObject):

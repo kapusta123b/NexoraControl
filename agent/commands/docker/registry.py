@@ -1,7 +1,9 @@
 """Docker commands organized by function, independent of desktop UI categories."""
 from commands.registry_helpers import register_handlers
-from commands.validators.docker import docker_ps_validator, docker_images_validator
-from . import information, containers, images, networks, volumes, compose
+from commands.validators.docker import (docker_images_validator,
+                                        docker_ps_validator)
+
+from . import compose, containers, images, information, networks, volumes
 
 COMMAND_INFO_DOCKER = register_handlers(information, [
     'docker_ps','docker_ps_all','docker_logs','docker_stats','docker_inspect',

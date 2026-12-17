@@ -1,10 +1,8 @@
 import json
 
-from PySide6.QtCore import Signal, Slot, QUrl
-from PySide6.QtWebSockets import QWebSocket
-
 from api.client import NexoraClient
-
+from PySide6.QtCore import QUrl, Signal, Slot
+from PySide6.QtWebSockets import QWebSocket
 from services.workers.base_worker import BaseWorker
 
 

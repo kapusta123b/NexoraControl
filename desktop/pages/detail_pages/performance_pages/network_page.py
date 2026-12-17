@@ -1,30 +1,16 @@
-from services.utils.string_utils import (
-    UNIT_MAP,
-    byte_converter,
-    calculate_bytes_per_second,
-    calculate_metric_rate,
-)
-from services.utils.widgets_utils import (
-    apply_style_for_tables,
-    set_gauge,
-    update_or_create_row_item,
-)
-
-from styles.metric_colors import MetricColors as C
-
-from services.pollers.metrics_poller import AgentMetricPoller
-
-from services.stores.agent_metric_store import MetricStore
-
-from services.graph_helper import MetricGraphHelper
-
-from services.widgets.gauge import SimpleNetdataGauge
-from services.widgets.box_messages import MessageBox
-
-from PySide6.QtWidgets import QHeaderView, QButtonGroup
-
 from PySide6.QtCore import QObject
-
+from PySide6.QtWidgets import QButtonGroup, QHeaderView
+from services.graph_helper import MetricGraphHelper
+from services.pollers.metrics_poller import AgentMetricPoller
+from services.stores.agent_metric_store import MetricStore
+from services.utils.string_utils import (UNIT_MAP, byte_converter,
+                                         calculate_bytes_per_second,
+                                         calculate_metric_rate)
+from services.utils.widgets_utils import (apply_style_for_tables, set_gauge,
+                                          update_or_create_row_item)
+from services.widgets.box_messages import MessageBox
+from services.widgets.gauge import SimpleNetdataGauge
+from styles.metric_colors import MetricColors as C
 from ui.main_window import Ui_MainWindow
 
 

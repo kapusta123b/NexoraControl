@@ -1,8 +1,8 @@
 from datetime import timedelta
 
 from django.core.management.base import BaseCommand
-from django.utils import timezone
 from django.db import transaction
+from django.utils import timezone
 
 from apps.agents.models.agent import Agent
 from apps.agents.models.command import Command as AgentCommand

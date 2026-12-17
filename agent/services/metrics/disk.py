@@ -1,7 +1,7 @@
-import psutil
-
 import json
 import subprocess
+
+import psutil
 
 
 def _get_table_drives() -> list[dict]:

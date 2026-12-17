@@ -1,16 +1,8 @@
-from PySide6.QtCore import QObject
-
 from api.client import NexoraClient
-
-from services.utils.widgets_utils import (
-    apply_style_for_tables,
-    setup_table,
-)
-
-from services.stores.agent_store import AgentHardwareInfoStore
-
+from PySide6.QtCore import QObject
 from services.pollers.hardware_poller import HardwarePoller
-
+from services.stores.agent_store import AgentHardwareInfoStore
+from services.utils.widgets_utils import apply_style_for_tables, setup_table
 from ui.main_window import Ui_MainWindow
 
 

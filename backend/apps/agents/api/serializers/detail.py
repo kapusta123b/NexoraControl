@@ -1,8 +1,8 @@
 from rest_framework import serializers
 
-from apps.agents.models.metric import AgentMetric
 from apps.agents.models.agent import Agent
 from apps.agents.models.agent_information import AgentSystemInfo
+from apps.agents.models.metric import AgentMetric
 
 
 class AgentDetailSerializer(serializers.ModelSerializer):

@@ -1,4 +1,5 @@
 from typing import Any, Literal
+
 import httpx
 
 MethodType = Literal["GET", "POST", "PUT", "PATCH", "DELETE"]

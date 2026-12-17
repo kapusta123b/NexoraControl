@@ -2,9 +2,7 @@ from datetime import datetime
 
 from PySide6.QtCore import Qt, Signal
 from PySide6.QtWidgets import QWidget
-
 from services.utils.widgets_utils import apply_style_property
-
 from ui.recent_command_widget import Ui_recent_command_widget
 
 

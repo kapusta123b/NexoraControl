@@ -2,12 +2,10 @@ from rest_framework import status
 from rest_framework.response import Response
 from rest_framework.views import APIView
 
-from apps.agents.selectors.metrics import (
-    get_network_metrics,
-    get_resource_metrics,
-    get_storage_metrics,
-    get_thermal_metrics,
-)
+from apps.agents.selectors.metrics import (get_network_metrics,
+                                           get_resource_metrics,
+                                           get_storage_metrics,
+                                           get_thermal_metrics)
 
 
 class AgentResourceMetricHistoryView(APIView):

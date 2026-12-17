@@ -1,19 +1,13 @@
 from datetime import datetime
 
-from PySide6.QtWidgets import QButtonGroup, QLayout
-from PySide6.QtCore import QObject
-
 from api.client import NexoraClient
-
-from services.utils.widgets_utils import apply_style_property
-
-from services.widgets.recent_command_card import CommandCardWidget
-
+from PySide6.QtCore import QObject
+from PySide6.QtWidgets import QButtonGroup, QLayout
 from services.pollers.overview_poller import DetailOverviewPoller
-
 from services.stores.agent_command_store import CommandsStore
 from services.stores.agent_store import DetailAgentStore
-
+from services.utils.widgets_utils import apply_style_property
+from services.widgets.recent_command_card import CommandCardWidget
 from ui.main_window import Ui_MainWindow
 
 

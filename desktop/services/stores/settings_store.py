@@ -1,19 +1,11 @@
 from PySide6.QtCore import QSettings
-
-from services.app_settings import (
-    APPLICATION_NAME,
-    ORGANIZATION_NAME,
-    DesktopPreferences,
-    normalize_api_base_url,
-)
+from services.app_settings import (APPLICATION_NAME, ORGANIZATION_NAME,
+                                   DesktopPreferences, normalize_api_base_url)
 
 
 class DesktopSettingsStore:
-<<<<<<< HEAD
-=======
     """Persist desktop preferences in the current user's local settings store."""
 
->>>>>>> refs/remotes/origin/main
     def __init__(self, settings: QSettings | None = None) -> None:
         self.qsettings = (
             settings
@@ -97,13 +89,12 @@ class DesktopSettingsStore:
             "safety/confirm_dangerous_commands",
             bool(preferences.confirm_dangerous_commands),
         )
-<<<<<<< HEAD
         self.qsettings.setValue(
             "safety/notify_failures", bool(preferences.notify_failures)
         )
-=======
-        self.qsettings.setValue("safety/notify_failures", bool(preferences.notify_failures))
->>>>>>> refs/remotes/origin/main
+        self.qsettings.setValue(
+            "safety/notify_failures", bool(preferences.notify_failures)
+        )
         self.qsettings.sync()
 
         if self.qsettings.status() != QSettings.Status.NoError:

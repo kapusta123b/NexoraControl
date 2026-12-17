@@ -1,24 +1,17 @@
 import sys
 
 import PySide6.QtOpenGL
-
-from PySide6.QtWidgets import QApplication, QButtonGroup, QMainWindow
-
 from api.client import NexoraClient
-
-from pages.settings_page import SettingsController
-from pages.logs_page import LogsController
-
-from services.stores.settings_store import DesktopSettingsStore
-from services.stores.agent_store import AgentsListStore
-
-from services.pollers.agents_list_poller import AgentsListPoller
-
 from pages.agent_detail_page import AgentDetailController
 from pages.agents_list_page import AgentsController
 from pages.dashboard_page import DashboardController
 from pages.fleet_command_page import FleetCommandController
-
+from pages.logs_page import LogsController
+from pages.settings_page import SettingsController
+from PySide6.QtWidgets import QApplication, QButtonGroup, QMainWindow
+from services.pollers.agents_list_poller import AgentsListPoller
+from services.stores.agent_store import AgentsListStore
+from services.stores.settings_store import DesktopSettingsStore
 from ui.main_window import Ui_MainWindow
 
 

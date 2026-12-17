@@ -10,7 +10,7 @@ from datetime import datetime, timezone
 from api.client import BasicClient
 from commands.catalog import COMMANDS_BY_ID
 from commands.docker.registry import COMMAND_DOCKER
-from commands.executor import subprocess_executor, _limit
+from commands.executor import _limit, subprocess_executor
 from commands.system.registry import COMMAND_SYSTEM
 
 COMMANDS = COMMAND_SYSTEM | COMMAND_DOCKER

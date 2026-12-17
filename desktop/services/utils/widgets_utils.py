@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
 
-from PySide6.QtWidgets import QTableWidget, QTableWidgetItem, QProgressBar, QHeaderView
-
+from PySide6.QtWidgets import (QHeaderView, QProgressBar, QTableWidget,
+                               QTableWidgetItem)
 from services.widgets.gauge import SimpleNetdataGauge
 
 

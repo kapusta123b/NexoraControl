@@ -1,10 +1,7 @@
 from api.client import NexoraClient
-
-from services.workers.command_worker import CommandsWorker
-
-from services.stores.agent_command_store import CommandsStore
-
 from services.pollers.base_poller import BasePoller
+from services.stores.agent_command_store import CommandsStore
+from services.workers.command_worker import CommandsWorker
 
 
 class CommandPoller(BasePoller):

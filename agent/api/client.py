@@ -2,7 +2,6 @@ import logging
 from typing import Any, Literal
 
 import httpx
-
 from config.config import Settings, load_settings
 
 MethodType = Literal[

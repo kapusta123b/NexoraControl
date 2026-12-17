@@ -1,7 +1,5 @@
-import subprocess
-
 import platform
-
+import subprocess
 import urllib.request
 
 

@@ -1,15 +1,10 @@
-from PySide6.QtWidgets import QHeaderView
-
-from services.utils.widgets_utils import (
-    apply_style_for_tables,
-    setup_table,
-    update_or_create_row_item,
-)
-from services.pollers.agents_list_poller import AgentsListPoller
-from services.stores.agent_store import AgentsListStore
-
 from datetime import datetime
 
+from PySide6.QtWidgets import QHeaderView
+from services.pollers.agents_list_poller import AgentsListPoller
+from services.stores.agent_store import AgentsListStore
+from services.utils.widgets_utils import (apply_style_for_tables, setup_table,
+                                          update_or_create_row_item)
 from ui.main_window import Ui_MainWindow
 
 

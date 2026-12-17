@@ -1,7 +1,6 @@
 from api.client import NexoraClient
-
-from services.stores.agent_metric_store import MetricStore
 from services.pollers.base_poller import BasePoller
+from services.stores.agent_metric_store import MetricStore
 from services.workers.metric_worker import AgentMetricWorker
 
 

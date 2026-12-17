@@ -1,6 +1,6 @@
-from apps.agents.models.command import Command
-
 from django.db import transaction
+
+from apps.agents.models.command import Command
 
 
 def update_commands_status(queryset):

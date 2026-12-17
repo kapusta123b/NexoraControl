@@ -2,7 +2,8 @@
 
 from commands.registry_helpers import register_handlers
 from commands.validators.system import service_validator_for
-from . import system, processes, services, network, storage, diagnostics
+
+from . import diagnostics, network, processes, services, storage, system
 from .output_parser import system_cpu_info_output, system_processes_output
 
 COMMAND_HOST_SYSTEM = register_handlers(

@@ -1,22 +1,14 @@
 from django.urls import path
 
-from apps.agents.api.views.agent import (
-    AgentDetailView,
-    AgentHeartbeatView,
-    AgentListView,
-    AgentSystemInformation,
-)
-from apps.agents.api.views.commands import (
-    CommandBulkUpdateView,
-    CommandListView,
-    CommandPendingListView,
-)
-from apps.agents.api.views.metrics import (
-    AgentResourceMetricHistoryView,
-    AgentStorageMetricHistoryView,
-    AgentThermalMetricHistoryView,
-    AgentNetworkMetricHistoryView,
-)
+from apps.agents.api.views.agent import (AgentDetailView, AgentHeartbeatView,
+                                         AgentListView, AgentSystemInformation)
+from apps.agents.api.views.commands import (CommandBulkUpdateView,
+                                            CommandListView,
+                                            CommandPendingListView)
+from apps.agents.api.views.metrics import (AgentNetworkMetricHistoryView,
+                                           AgentResourceMetricHistoryView,
+                                           AgentStorageMetricHistoryView,
+                                           AgentThermalMetricHistoryView)
 
 app_name = "agents"
 

@@ -1,9 +1,7 @@
-from PySide6.QtCore import QTimer
-
 from api.client import NexoraClient
+from PySide6.QtCore import QTimer
 from services.pollers.base_poller import BasePoller
 from services.stores.agent_store import AgentsListStore
-
 from services.workers.agents_list_worker import AgentsListWorker
 
 

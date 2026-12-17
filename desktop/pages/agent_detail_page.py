@@ -1,16 +1,11 @@
-from PySide6.QtCore import QObject
-
-from PySide6.QtWidgets import QButtonGroup
-
 from api.client import NexoraClient
-
-from services.stores.agent_command_store import CommandsStore
-
 from pages.detail_pages.command_page import DetailCommandController
 from pages.detail_pages.hardware_page import DetailHardwareController
-from pages.detail_pages.performance_page import DetailPerformanceController
 from pages.detail_pages.overview_page import DetailOverviewController
-
+from pages.detail_pages.performance_page import DetailPerformanceController
+from PySide6.QtCore import QObject
+from PySide6.QtWidgets import QButtonGroup
+from services.stores.agent_command_store import CommandsStore
 from ui.main_window import Ui_MainWindow
 
 
