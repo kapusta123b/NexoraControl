@@ -1,4 +1,4 @@
-from datetime import datetime, timezone
+from datetime import datetime, UTC
 
 from PySide6.QtWidgets import (QHeaderView, QProgressBar, QTableWidget,
                                QTableWidgetItem)
@@ -138,7 +138,7 @@ def setup_table(table: QTableWidget, table_data: dict | list, info_keys: tuple):
                     dt = datetime.fromisoformat(str(val))
 
                     if dt.tzinfo is None:
-                        dt = dt.replace(tzinfo=timezone.utc)
+                        dt = dt.replace(tzinfo=UTC)
 
                     local_dt = dt.astimezone()
 

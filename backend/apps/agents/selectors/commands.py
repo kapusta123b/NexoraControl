@@ -30,6 +30,6 @@ def get_command_queryset(request, pk):
         except ValueError:
             raise ValidationError(
                 {"count": "Invalid 'count' parameter. Must be a positive integer."}
-            )
+            ) from None
 
     return queryset

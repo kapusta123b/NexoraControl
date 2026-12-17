@@ -1,6 +1,5 @@
 import sys
 
-import PySide6.QtOpenGL
 from api.client import NexoraClient
 from pages.agent_detail_page import AgentDetailController
 from pages.agents_list_page import AgentsController
@@ -113,7 +112,7 @@ if __name__ == "__main__":
     window = MainWindow()
 
     try:
-        with open("styles/theme.qss", "r") as f:
+        with open("styles/theme.qss") as f:
             qss_rules = f.read()
             app.setStyleSheet(qss_rules)
 

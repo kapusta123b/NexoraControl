@@ -8,7 +8,7 @@ from apps.agents.models import Agent
 class AgentTokenAuthentication(authentication.BaseAuthentication):
     def authenticate(self, request):
         auth_header = request.headers.get("Authorization", "")
-        
+
         if not auth_header.startswith("Bearer "):
             return None
 
@@ -18,7 +18,9 @@ class AgentTokenAuthentication(authentication.BaseAuthentication):
             token_uuid = uuid.UUID(raw_token)
 
         except ValueError:
-            raise exceptions.AuthenticationFailed("Invalid token format (UUID required)")
+            raise exceptions.AuthenticationFailed(
+                "Invalid token format (UUID required)"
+            ) from None
 
         agent = Agent.objects.filter(token=token_uuid).first()
 

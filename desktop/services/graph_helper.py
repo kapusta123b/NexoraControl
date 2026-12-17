@@ -80,11 +80,11 @@ class MetricGraphHelper:
         self.timestamps.append(timestamp)
         current_len = len(self.timestamps)
 
-        for name in self.curves.keys():
+        for name in self.curves:
             if name not in self.series_data:
                 self.series_data[name] = [0.0] * (current_len - 1)
 
-        for name in self.series_data.keys():
+        for name in self.series_data:
             val = values_dict.get(name, 0.0)
             self.series_data[name].append(val)
 

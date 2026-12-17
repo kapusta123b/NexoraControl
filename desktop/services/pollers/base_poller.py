@@ -1,4 +1,5 @@
-from typing import Any, Callable
+from typing import Any
+from collections.abc import Callable
 
 from api.client import NexoraClient
 from PySide6.QtCore import QObject, QThread

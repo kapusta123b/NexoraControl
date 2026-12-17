@@ -1,22 +1,19 @@
 import json
 from dataclasses import dataclass
-from multiprocessing import Value
 from typing import Any
 
 from api.client import NexoraClient
-from PySide6.QtCore import QObject, Qt, Signal
-from PySide6.QtWidgets import (QAbstractItemView, QApplication, QCheckBox,
+from PySide6.QtCore import QObject
+from PySide6.QtWidgets import (QApplication, QCheckBox,
                                QComboBox, QDoubleSpinBox, QLabel, QLineEdit,
                                QMessageBox, QPlainTextEdit, QSpinBox,
-                               QTableWidget, QTableWidgetItem, QTabWidget,
+                               QTableWidget, QTabWidget,
                                QVBoxLayout)
 from services.command_field_helper import CommandFieldBuilder
 from services.commands_map import COMMANDS_REGISTRY
 from services.pollers.command_poller import CommandPoller
 from services.stores.agent_command_store import CommandsStore
-from services.utils.widgets_utils import apply_style_for_tables, setup_table
 from services.widgets.box_messages import MessageBox
-from ui.main_window import Ui_MainWindow
 
 
 @dataclass
@@ -145,7 +142,7 @@ class CommandController(QObject):
                 if isinstance(widget, QCheckBox):
                     widget.stateChanged.connect(
                         lambda value, n=name: self._fill_payload_editors(
-                            n, (True if value else False)
+                            n, (bool(value))
                         )
                     )
 
@@ -281,7 +278,7 @@ class CommandController(QObject):
         self,
         state: int,
     ):
-        is_read_only = False if state else True
+        is_read_only = not state
 
         self.widgets.payload_editor.setReadOnly(is_read_only)
 

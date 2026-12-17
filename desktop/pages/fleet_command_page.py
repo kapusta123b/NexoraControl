@@ -1,5 +1,4 @@
 from api.client import NexoraClient
-from PySide6.QtWidgets import QAbstractItemView
 from services.command_controller import CommandController, CommandWidgets
 from services.commands_map import COMMANDS_REGISTRY
 from services.stores.agent_command_store import CommandsStore
@@ -110,7 +109,7 @@ class FleetCommandController(CommandController):
                 for command_name, data in commands.items()
             ]
 
-        if category_name and not category_name == "All categories":
+        if category_name and category_name != "All categories":
             self.commands_catalog = [
                 cmd
                 for cmd in self._full_commands_catalog

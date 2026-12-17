@@ -22,4 +22,4 @@ class MessageBox:
 
         except AttributeError as e:
             logging.exception(f"Invalid method name: {e}")
-            return None
+            return

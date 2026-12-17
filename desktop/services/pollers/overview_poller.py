@@ -30,8 +30,10 @@ class DetailOverviewPoller(BasePoller):
         self,
         agent_id: int | None = None,
         command_type: str | None = None,
-        payload: dict = {},
+        payload: dict = None,
     ) -> None:
+        if payload is None:
+            payload = {}
         if agent_id:
             if self.agent_id != agent_id:
                 self._cancel_all_requests()
@@ -71,8 +73,10 @@ class DetailOverviewPoller(BasePoller):
         )
 
     def _start_commands_worker(
-        self, command_type: str | None = None, payload: dict = {}
+        self, command_type: str | None = None, payload: dict = None
     ) -> None:
+        if payload is None:
+            payload = {}
         worker = CommandsWorker(self.client, self.agent_id)
 
         if command_type:

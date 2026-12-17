@@ -1,9 +1,6 @@
-import json
-from typing import Any
 
 from api.client import NexoraClient
-from PySide6.QtWidgets import (QAbstractItemView, QCheckBox, QLineEdit,
-                               QTableWidgetItem)
+from PySide6.QtWidgets import (QAbstractItemView)
 from services.command_controller import CommandController, CommandWidgets
 from services.commands_map import COMMANDS_REGISTRY
 from services.stores.agent_command_store import CommandsStore
@@ -52,7 +49,7 @@ class DetailCommandController(CommandController):
 
         self.ui.agent_command_raw_mode_checkbox.stateChanged.connect(
             lambda value: self.ui.agent_command_payload_editor.setReadOnly(
-                (False if value else True)
+                not value
             )
         )
 

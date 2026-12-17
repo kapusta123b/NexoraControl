@@ -10,11 +10,15 @@ class CommandsWorker(BaseWorker):
         self.agent_id = agent_id
 
     @Slot()
-    def get_agent_commands(self, params: dict = {}):
+    def get_agent_commands(self, params: dict = None):
+        if params is None:
+            params = {}
         self._run_async(self.client.commands.get_commands, self.agent_id, params)
 
     @Slot()
-    def create_agent_command(self, command_type: str, payload: dict = {}):
+    def create_agent_command(self, command_type: str, payload: dict = None):
+        if payload is None:
+            payload = {}
         self._run_async(
             self.client.commands.create_command, self.agent_id, command_type, payload
         )

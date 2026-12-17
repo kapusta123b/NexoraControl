@@ -1,5 +1,5 @@
 from PySide6.QtCore import QObject
-from PySide6.QtWidgets import QButtonGroup, QHeaderView
+from PySide6.QtWidgets import QButtonGroup
 from services.graph_helper import MetricGraphHelper
 from services.pollers.metrics_poller import AgentMetricPoller
 from services.stores.agent_metric_store import MetricStore
@@ -110,7 +110,7 @@ class PerformanceNetworkPage(QObject):
     def on_history_received(self, metrics: dict):
         current_page_widget = self.ui.performance_stacked_content.currentWidget()
 
-        if not current_page_widget == self.ui.performance_network_page:
+        if current_page_widget != self.ui.performance_network_page:
             return
 
         incoming_timestamps = metrics.get("timestamps", [])
@@ -148,7 +148,7 @@ class PerformanceNetworkPage(QObject):
 
         self.delta_time = timestamp - self.last_timestamp
         if self.delta_time > 0:
-            for network_name in self.network_counters.keys():
+            for network_name in self.network_counters:
                 if network_name not in current_network:
                     return
 
@@ -292,8 +292,7 @@ class PerformanceNetworkPage(QObject):
 
         if (
             current_network_group not in self.network_counters
-            or not self.current_graph_data_type
-            in self.network_counters[current_network_group]
+            or self.current_graph_data_type not in self.network_counters[current_network_group]
         ):
             fields_map = {
                 "traffic": "traffic_recv,traffic_sent",
@@ -368,7 +367,7 @@ class PerformanceNetworkPage(QObject):
             )
 
     def _init_data_unit_selector(self) -> None:
-        unit_keys = [unit.upper() + "/s" for unit in UNIT_MAP.keys()]
+        unit_keys = [unit.upper() + "/s" for unit in UNIT_MAP]
         self.ui.network_traffic_unit_combo_box.addItems(unit_keys)
 
         default_index = self.ui.network_traffic_unit_combo_box.findText("MB/s")
@@ -395,26 +394,26 @@ class PerformanceNetworkPage(QObject):
         traffic_rx_bps = calculate_metric_rate(
             current_network_interface,
             last_network_interface,
-            f"traffic_recv",
+            "traffic_recv",
             delta_time,
         )
         traffic_tx_bps = calculate_metric_rate(
             current_network_interface,
             last_network_interface,
-            f"traffic_sent",
+            "traffic_sent",
             delta_time,
         )
 
         packets_rx_bps = calculate_metric_rate(
             current_network_interface,
             last_network_interface,
-            f"packets_recv",
+            "packets_recv",
             delta_time,
         )
         packets_tx_bps = calculate_metric_rate(
             current_network_interface,
             last_network_interface,
-            f"packets_sent",
+            "packets_sent",
             delta_time,
         )
 

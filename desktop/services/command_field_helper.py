@@ -1,7 +1,6 @@
-from PySide6.QtCore import Qt
 from PySide6.QtWidgets import (QAbstractSpinBox, QCheckBox, QComboBox,
-                               QDoubleSpinBox, QFrame, QHBoxLayout, QLabel,
-                               QLineEdit, QSizePolicy, QSpinBox, QVBoxLayout,
+                               QDoubleSpinBox, QFrame, QLabel,
+                               QLineEdit, QSpinBox, QVBoxLayout,
                                QWidget)
 
 

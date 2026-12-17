@@ -20,7 +20,7 @@ def _get_metric_fields_by_time(
     except ValueError:
         raise ValidationError(
             {"hours": "Invalid 'hours' parameter. Must be a positive integer."}
-        )
+        ) from None
 
     start_time = now - timedelta(hours=hours)
 

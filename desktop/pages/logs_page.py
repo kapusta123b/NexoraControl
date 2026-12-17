@@ -1,5 +1,4 @@
 from api.client import NexoraClient
-from PySide6.QtWidgets import QTableWidget
 from services.command_controller import CommandController, CommandWidgets
 from services.pollers.command_poller import CommandPoller
 from services.stores.agent_command_store import CommandsStore

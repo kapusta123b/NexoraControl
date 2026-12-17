@@ -71,13 +71,13 @@ class PerformanceComputePage:
         )
 
         if load_average_values:
-            m1, m5, m15 = zip(*load_average_values)
+            m1, m5, m15 = zip(*load_average_values, strict=False)
             self.load_average_graph.update_data(
                 incoming_timestamps, {"1m": list(m1), "5m": list(m5), "15m": list(m15)}
             )
 
         if cpu_load_per_core_values:
-            cores_transposed = list(zip(*cpu_load_per_core_values))
+            cores_transposed = list(zip(*cpu_load_per_core_values, strict=False))
             if not self.cores_initialized:
                 self._init_core_series(len(cores_transposed))
 

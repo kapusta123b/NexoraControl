@@ -61,7 +61,7 @@ class AgentDetailController(QObject):
             ),
         }
 
-        for button, (page_widget, activate_method) in self.nav_mapping.items():
+        for button, (_page_widget, _activate_method) in self.nav_mapping.items():
             self.detail_nav_group.addButton(button)
 
             button.clicked.connect(self.on_nav_button_clicked)

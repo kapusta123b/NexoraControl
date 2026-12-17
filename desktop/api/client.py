@@ -22,14 +22,18 @@ class NexoraCommandClient:
         self._request = request_func
         self.path = "agents/"
 
-    async def get_commands(self, agent_id: int, params: dict = {}) -> list[dict]:
+    async def get_commands(
+        self, agent_id: int, params: dict | None = None
+    ) -> list[dict]:
         return await self._request(
             "GET", f"{self.path}{agent_id}/commands/", params=params
         )
 
     async def create_command(
-        self, agent_id: int, command_type: str, payload: dict = {}
+        self, agent_id: int, command_type: str, payload: dict = None
     ) -> dict:
+        if payload is None:
+            payload = {}
         return await self._request(
             "POST",
             f"{self.path}{agent_id}/commands/",

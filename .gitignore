@@ -20,7 +20,6 @@ wheels/
 .installed.cfg
 *.egg
 node_modules/
-pyproject.toml
 
 #PySide
 pysidedeploy.spec

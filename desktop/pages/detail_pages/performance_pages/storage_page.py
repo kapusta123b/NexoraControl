@@ -69,7 +69,7 @@ class PerformanceStoragePage:
     def on_history_received(self, metrics: dict) -> None:
         current_page_widget = self.ui.performance_stacked_content.currentWidget()
 
-        if not current_page_widget == self.ui.performance_storage_page:
+        if current_page_widget != self.ui.performance_storage_page:
             return
 
         incoming_timestamps = metrics.get("timestamps", [])
@@ -115,7 +115,7 @@ class PerformanceStoragePage:
         self.current_filesystems = current_filesystems
 
         if self.delta_time > 0:
-            for disk_name in self.storage_io_counters.keys():
+            for disk_name in self.storage_io_counters:
                 if disk_name not in current_devices and disk_name not in last_devices:
                     return
 
@@ -145,7 +145,7 @@ class PerformanceStoragePage:
         self.current_unit = self.ui.disk_data_unit_combo_box.currentText()
         self.formatted_current_unit = self.current_unit.split("/")[0].lower()
 
-        if not disk_name in self.storage_io_counters:
+        if disk_name not in self.storage_io_counters:
             self.performance_poller.on_clicked(
                 metric_type="storage", query_params={"disk": disk_name}
             )
@@ -177,7 +177,7 @@ class PerformanceStoragePage:
         )
 
     def _init_data_unit_selector(self) -> None:
-        unit_keys = [unit.upper() + "/s" for unit in UNIT_MAP.keys()]
+        unit_keys = [unit.upper() + "/s" for unit in UNIT_MAP]
         self.ui.disk_data_unit_combo_box.addItems(unit_keys)
 
         default_index = self.ui.disk_data_unit_combo_box.findText("MB/s")
@@ -195,7 +195,7 @@ class PerformanceStoragePage:
 
     def _init_disk_selector(self, disks: list[str]) -> None:
         if disks:
-            disks = [disk for disk in disks if not "p" in disk]
+            disks = [disk for disk in disks if "p" not in disk]
             self.ui.disks_combo_box.addItems(disks)
 
             self.ui.disks_combo_box.currentTextChanged.connect(

@@ -31,10 +31,10 @@ def get_os_info() -> str:
                 pass
         return f"Linux {platform.release()}"
 
-    elif system == "Windows":
+    if system == "Windows":
         return f"Windows {platform.release()}"
 
-    elif system == "Darwin":
+    if system == "Darwin":
         return f"macOS {platform.mac_ver()[0]}"
 
     return system

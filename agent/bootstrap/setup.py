@@ -367,7 +367,7 @@ async def setup_agent(force: bool = False) -> Settings | None:
     response, status = await request_with_live_spinner(client, "create_agent", payload)
 
     if not response:
-        return
+        return None
 
     agent_id = response.get("id")
     token = response.get("token")

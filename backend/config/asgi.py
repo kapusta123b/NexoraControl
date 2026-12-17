@@ -14,7 +14,7 @@ from apps.agents.consumer import MonitoringConsumer
 
 application = ProtocolTypeRouter({
     "http": django_asgi_app,
-    
+
     "websocket": AuthMiddlewareStack(
         URLRouter([
             path("ws/monitor/<int:agent_id>/", MonitoringConsumer.as_asgi()),

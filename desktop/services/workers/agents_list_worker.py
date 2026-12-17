@@ -1,5 +1,5 @@
 from api.client import NexoraClient
-from PySide6.QtCore import QObject, Signal, Slot
+from PySide6.QtCore import Slot
 from services.workers.base_worker import BaseWorker
 
 

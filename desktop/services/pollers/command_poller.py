@@ -37,8 +37,12 @@ class CommandPoller(BasePoller):
         self._start_commands_worker()
 
     def _start_commands_worker(
-        self, command_type: str | None = None, payload: dict = {}, params: dict = {}
+        self, command_type: str | None = None, payload: dict = None, params: dict = None
     ) -> None:
+        if params is None:
+            params = {}
+        if payload is None:
+            payload = {}
         worker = CommandsWorker(self.client, self.agent_id)
 
         if command_type:

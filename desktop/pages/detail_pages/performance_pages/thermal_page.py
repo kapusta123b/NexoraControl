@@ -1,4 +1,3 @@
-from PySide6.QtWidgets import QHeaderView
 from services.graph_helper import MetricGraphHelper
 from services.pollers.metrics_poller import AgentMetricPoller
 from services.stores.agent_metric_store import MetricStore
@@ -64,7 +63,7 @@ class PerformanceThermalPage:
     def on_history_received(self, metrics: dict):
         current_page_widget = self.ui.performance_stacked_content.currentWidget()
 
-        if not current_page_widget == self.ui.performance_thermal_page:
+        if current_page_widget != self.ui.performance_thermal_page:
             return
 
         incoming_timestamps = metrics.get("timestamps", [])
@@ -91,7 +90,7 @@ class PerformanceThermalPage:
         if not timestamp:
             return
 
-        for hardware_name in self.thermal_sensors_counters.keys():
+        for hardware_name in self.thermal_sensors_counters:
             if hardware_name not in current_thermals:
                 return
 

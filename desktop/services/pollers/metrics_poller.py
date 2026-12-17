@@ -18,8 +18,10 @@ class AgentMetricPoller(BasePoller):
         self,
         agent_id: int | None = None,
         metric_type: str | None = None,
-        query_params: dict = {},
+        query_params: dict = None,
     ) -> None:
+        if query_params is None:
+            query_params = {}
         if agent_id:
             self.agent_id = agent_id
 

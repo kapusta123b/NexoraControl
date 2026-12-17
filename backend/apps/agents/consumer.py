@@ -23,5 +23,5 @@ class MonitoringConsumer(AsyncWebsocketConsumer):
 
     async def send_agent_metrics(self, event):
         metrics_data = event['metrics']
-        
+
         await self.send(text_data=json.dumps(metrics_data))
